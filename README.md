@@ -11,6 +11,11 @@
 3. Under routes.py, you will find multiple adjustable options which you will adjust as needed; ie
 - Font size, font path, logging dir, etc. 
 4. **Y_POSITION** indicates the position where the text will appear. Depending on your certificate template, this position will need to be adjusted until text is dispalayed correctly on it
+- If using CTFd through docker, ensure to mount the logging directory as a volume. Below can help:
+```docker-compose
+    volumes:
+      - ./cert_logs:/var/log/certificates
+```
 5. Create a CTFd Page from the admin panel
 ![Creating a new page](Demos/image.png)
 6. On the newly created page, Create a button or link and save it. Customize to your preference and make sure it sends a GET request to:
